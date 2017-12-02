@@ -1,3 +1,3 @@
 # HOME
-Principal (HOME)
+[Principal](Home)
 # ARQUITECTURA
