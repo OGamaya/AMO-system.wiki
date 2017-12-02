@@ -17,5 +17,6 @@ T significa "Template" (Plantilla), la capa de presentación. Esta capa contiene
 
 V significa "View" (Vista), la capa de la lógica de negocios. Esta capa contiene la lógica que accede al modelo y la delega a la plantilla apropiada: puedes pensar en esto como un puente entre el modelos y las plantillas
 
+![](https://drive.google.com/file/d/19Sz2neOWwLdaro5AeblBGjMc94XHp8c8/view?usp=sharing)
 
 
