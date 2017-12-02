@@ -1,3 +1,4 @@
-# HOME
+### HOME
 [Principal](Home)
-# ARQUITECTURA
+###  ARQUITECTURA
+[Visión general](ARQUITECTURA)
