@@ -20,5 +20,4 @@ V significa "View" (Vista), la capa de la lógica de negocios. Esta capa contien
 [Modelo Vista Template](https://drive.google.com/file/d/19Sz2neOWwLdaro5AeblBGjMc94XHp8c8/view?usp=sharing)
 
 ## Estructura del proyecto
-Ver imagen.
-![ver imagen](https://drive.google.com/file/d/1qi6i7RskQbbDoekqMXrPmMuBDkQ3Zk5F/view?usp=sharing)
+[Ver estructura](https://drive.google.com/file/d/1qi6i7RskQbbDoekqMXrPmMuBDkQ3Zk5F/view?usp=sharing)
