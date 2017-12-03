@@ -46,27 +46,27 @@ Como usuario de la aplicación deseo poder acceder a las funcionalidades de la m
 
 Como consumidor deseo agregar un producto al carrito de compras a través de un botón. Cada vez que se agrega un nuevo ítem debe mostrarse en el ícono de carrito de compras el número de productos hasta el momento. Dentro del carrito de compras se muestra el nombre del producto, cantidad (libras) y precio individual y total.
 
-* HU_CON1- Consultar listado de productos
+* [HU_CON1- Consultar listado de productos](https://drive.google.com/file/d/1-nMXpxVFysTxOj-GMg1kWv5EiaBsxQgL/view?usp=sharing)
 
 Como consumidor deseo ver el listado de los productos disponibles para la semana. Deseo ver lo productos en un listado con el nombre y foto.
 
-* HU_CON4- Eliminar producto del carrito de compra
+* [HU_CON4- Eliminar producto del carrito de compra](https://drive.google.com/file/d/1nPLyvje_OoqaM3ZmL5H6PLAm-NUY3DhK/view?usp=sharing)
 
 Como consumidor, al seleccionar el carrito de compras, cada producto debe tener la opción de eliminarlo y quitar de la lista junto con el precio para restarlo del total de la compra.
 
-* HU_CON5- Confirmar Compra
+* [HU_CON5- Confirmar Compra](https://drive.google.com/file/d/11YqmVovj2dA_VZdimv0yjdLw5zBA9Xn8/view?usp=sharing)
 
 Como consumidor, al seleccionar el carrito de compras, debe existir una opción de aceptación de la compra, de tal forma que informe (como en una factura) los detalles de la facturación y lance la opción de compra a través de los diferentes medios de pago.
 
-* HU_PRO8 - Consultar pedidos por fecha
+* [HU_PRO8 - Consultar pedidos por fecha](https://drive.google.com/file/d/1P-Uggtk-xI-6txO9WWyeBlgLk8w6WrYN/view?usp=sharing)
 
 Como productor quiero consultar las ofertas aprobadas por fecha y ver en orden cronológico que cantidad de productos agrupadas por oferta me han comprado
 
-* HU_PRO9 - Consultar pedidos por producto
+* [HU_PRO9 - Consultar pedidos por producto](https://drive.google.com/file/d/1VpauXM799G7a_RRkwhYODm0i5iFZgZvO/view?usp=sharing)
 
 Como productor quiero consultar las ofertas aprobadas por producto para ver que cantidad me han comprado
 
-* HU_PRO6 - Consultar ofertas por producto
+* [HU_PRO6 - Consultar ofertas por producto](https://drive.google.com/file/d/13Aouty2feAuKuKHhd2tnnKcHgJXPB4Kc/view?usp=sharing)
 
 Como productor quiero consultar mis ofertas por producto para facilitar la búsqueda y ver el listado que tengo registrado en el sistema
 
