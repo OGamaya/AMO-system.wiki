@@ -10,23 +10,41 @@ Como productor quiero ingresar datos del producto tales como cantidad y precio p
 
 Como productor quiero editar los datos del producto tales como cantidad y precio para corregir los datos ingresados antes de que se cierre la fecha límite de ofertar
 
-* HU_ADM11 - Listar productos que se ofertaron para la semana de venta
+* [HU_ADM11 - Listar productos que se ofertaron para la semana de venta](https://drive.google.com/file/d/1dJqF6LoTAKdjue6RO6fKb0ILbVxyeijh/view?usp=sharing)
 
-* HU_ADM12 - Actualizar estado de una oferta (Aprobar o rechazar)
+Como administrador quiero listar los productos que se ofertaron para la semana de venta para ver los precios y cantidades de cada productor
 
-* HU_PRO7 - Consultar ofertas por estado (Aprobada, Rechazada, Pendiente de evaluación)
+* [HU_ADM12 - Actualizar estado de una oferta (Aprobar o rechazar)](https://drive.google.com/file/d/1YpuiEbY8K-e8in5HnrhuDXZM5WRs7DAy/view?usp=sharing)
 
-* HU_ADM13 - Notificar aceptación de ofertas (tarea automática)
+Como administrador quiero actualizar el estado de una oferta para aceptar o rechazar las propuestas de los productores.
 
-* HU_ADM18- Listar productos aprobados para la semana en venta
+* [HU_PRO7 - Consultar ofertas por estado (Aprobada, Rechazada, Pendiente de evaluación)](https://drive.google.com/file/d/19NfRCtXql9NmWcYHh1ItS7twR3QD2NcG/view?usp=sharing)
 
-* HU_ADM20- Definir precios
+Como productor quiero consultar mis ofertas por estado (Aprobada/Rechazada/Pendiente de Evaluación) para facilitar la búsqueda y ver cuales me han sido aprobadas, cuáles no y cuáles están pendientes por evaluar.
 
-* HU_ADM19- Definir cantidades disponibles
+* [HU_ADM13 - Notificar aceptación de ofertas (tarea automática)](https://drive.google.com/file/d/1CVji1zTBgoAwsruXBoCdGIWASboZeFSz/view?usp=sharing)
 
-* HU_USER1 – Ingresar usuario y contraseña
+Como administrador quiero notificar la aceptación de una oferta para que los productores se enteren de forma inmediata la aprobación de sus ofertas.
 
-* HU_CON3 - Agregar producto al carrito de compra
+* [Como administrador quiero listar los productos aprobados para la semana en venta para visualizar el detalle de precios y cantidades ofertadas por los productores aceptados.](https://drive.google.com/file/d/1MD1A6llSPIsqCE5YuxKhcGnIQ3Vg72wC/view?usp=sharing)
+
+Como administrador quiero listar los productos aprobados para la semana en venta para visualizar el detalle de precios y cantidades ofertadas por los productores aceptados.
+
+* [HU_ADM20- Definir precios](https://drive.google.com/file/d/1_5ZQbv9F9XQh2MCh-EGNYkHErTkGcJfo/view?usp=sharing)
+
+Como administrador quiero definir los precios de cada producto para el catálogo que visualizarán los consumidores
+
+* [HU_ADM19- Definir cantidades disponibles](https://drive.google.com/file/d/1W8JkIXOaCzinFwMIkc6BRXOFvd13arJ4/view?usp=sharing)
+
+Como administrador quiero definir las cantidades disponibles de cada producto del catálogo para el inventario que visualizarán los consumidores
+
+* [HU_USER1 – Ingresar usuario y contraseña](https://drive.google.com/file/d/1s_1rfGwJwOhxI0GvBS_WU-HyRYD9114S/view?usp=sharing)
+
+Como usuario de la aplicación deseo poder acceder a las funcionalidades de la misma, según mi perfil, por medio del ingreso de mi usuario y contraseña
+
+* [HU_CON3 - Agregar producto al carrito de compra](https://drive.google.com/file/d/1N52H5OEYH1HnM0H37qtN9MjIva3YLgMI/view?usp=sharing)
+
+Como consumidor deseo agregar un producto al carrito de compras a través de un botón. Cada vez que se agrega un nuevo ítem debe mostrarse en el ícono de carrito de compras el número de productos hasta el momento. Dentro del carrito de compras se muestra el nombre del producto, cantidad (libras) y precio individual y total.
 
 * HU_CON1- Consultar listado de productos
 
