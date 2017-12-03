@@ -1,9 +1,14 @@
 * [HU_PRO2 – Consultar productos permitidos para ofertar](https://drive.google.com/file/d/1JqLi1HZPy_B3dWVixaI-asEF1Fp5lXqa/view?usp=sharing)
+
 Como productor quiero consultar el listado de productos que tengo permitido para realizar una oferta sobre ellos.
 
-* HU_PRO3 – Ingresar datos del producto (cantidad y precio)
+* [HU_PRO3 – Ingresar datos del producto (cantidad y precio)](https://drive.google.com/file/d/1Xe58LkltBhsm1X3sMlpcxAAQBROD1eZT/view?usp=sharing)
 
-* HU_PRO4 – Editar datos del producto (cantidad y precio)
+Como productor quiero ingresar datos del producto tales como cantidad y precio para indicar que cantidad de los mismos tengo disponibles y a qué precio los ofrezco.
+
+* [HU_PRO4 – Editar datos del producto (cantidad y precio)](https://drive.google.com/file/d/1Ob5gNmVZH_2wpG0St-eo01OIChyD91xw/view?usp=sharing)
+
+Como productor quiero editar los datos del producto tales como cantidad y precio para corregir los datos ingresados antes de que se cierre la fecha límite de ofertar
 
 * HU_ADM11 - Listar productos que se ofertaron para la semana de venta
 
