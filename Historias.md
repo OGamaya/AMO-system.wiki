@@ -70,18 +70,34 @@ Como productor quiero consultar las ofertas aprobadas por producto para ver que 
 
 Como productor quiero consultar mis ofertas por producto para facilitar la búsqueda y ver el listado que tengo registrado en el sistema
 
-* HU_REP1 - Ver histórico de precios de un productor
+* [HU_REP1 - Ver histórico de precios de un productor](https://drive.google.com/file/d/10xQUc8SYJPWODLeGG88SBIEjH8MmHfSf/view?usp=sharing)
 
-* HU_ADM8 – Ingresar datos del producto
+Como administrador quiero ver el histórico de precios de un producto para realizar el análisis de en que temporadas es más barato o más caro un producto.
 
-* HU_ADM1 – Crear Productor
+* [HU_ADM8 – Ingresar datos del producto](https://drive.google.com/file/d/18rUMtYZOcf3IKOo2cCZJjkPwXaBj-GoG/view?usp=sharing)
 
-* HU_ADM10 - Activar/Inactivar producto
+Como administrador quiero ingresar datos de un producto para crearlo y ponerlo a disposición de los productores para que oferten y de los consumidores para que compren.
 
-* HU_ADM23 - Confirmar al productor el pedido de la semana
+* [HU_ADM1 – Crear Productor](https://drive.google.com/file/d/1UlajypQp_VameXJry1Zhj1bbxwhgPBTg/view?usp=sharing)
 
-* HU_CON15 - Registrar datos de ingreso
+Como administrador quiero crear el perfil de un productor para cargar la información proveída (datos de registro, fotos, descripción de la finca, etc.) y darle acceso a la plataforma
 
-* HU_PRO5 - Retirar oferta
+* [HU_ADM10 - Activar/Inactivar producto](https://drive.google.com/file/d/1UNPNTh7pNXzFgGoOfgVsISkUEEVakmSb/view?usp=sharing)
 
-* HU_PRO10 - Unificar vista de oferta
+Como administrador quiero activar / inactivar un producto para ponerlo disponible o no a un productor para que oferte.
+
+* [HU_ADM23 - Confirmar al productor el pedido de la semana](https://drive.google.com/file/d/1O6FhQb6yAOo4-zrAFuR_0r-Zf8jVaXQM/view?usp=sharing)
+
+Como administrador quiero que el sistema le confirme al productor el pedido de la semana cuando se finalicen las ventas permitidas para indicarle el total de productos vendidos.
+
+* [HU_CON15 - Registrar datos de ingreso](https://drive.google.com/file/d/1kP2Z4z71sAAFSbPgrPUaNoyYHxn7ugEc/view?usp=sharing)
+
+Como consumidor deseo registrar mis datos para poder realizar compras en la plataforma.
+
+* [HU_PRO5 - Retirar oferta](https://drive.google.com/file/d/1RenDJ93FfeRZA0iabMGnnxduIK7QmOAZ/view?usp=sharing)
+
+Como productor quiero retirar una oferta para evitar que sea tenida en cuenta por el administrador al momento de su evaluación.
+
+* [HU_PRO10 - Unificar vista de oferta](https://drive.google.com/file/d/16Mg_T0GttcMN7voREtILGc82HStAh444/view?usp=sharing)
+
+Cómo productor quiero ver toda la información de las ofertas en una sola vista para facilitar las consultas
