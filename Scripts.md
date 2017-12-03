@@ -1,18 +1,24 @@
 ## SCRIPTS CODESHIP
 
 ## SETUP
- We support all major Python versions. Please see our documentation for a full list.
- https://documentation.codeship.com/basic/languages-frameworks/python/
+--We support all major Python versions. Please see our documentation for a full list.
 
- By default we use the Python version specified in via the PYENV_VERSION environment
- variable and fall back to the latest version from the 2.7 release branch.
-pyenv local 3.6
+--https://documentation.codeship.com/basic/languages-frameworks/python/
+
+--By default we use the Python version specified in via the PYENV_VERSION environment
+
+--variable and fall back to the latest version from the 2.7 release branch.
+
+--pyenv local 3.6
 
 export CHROMEDRIVER_VERSION=2.31
+
 \curl -sSL https://raw.githubusercontent.com/codeship/scripts/master/packages/chromedriver.sh | bash -s
+
 pip install -r requirements.txt
 
-Run database migrations
+--Run database migrations
+
 python manage.py migrate --noinput
 
 ## TEST
