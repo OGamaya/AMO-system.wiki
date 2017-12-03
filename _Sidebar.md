@@ -5,5 +5,5 @@
 * [Diagramas](DIAGRAMAS)
 * [Manuales](Manuales)
 ### HISTORIAS DE USUARIO
-* [Detalle](HIistorias)
+* [Detalle](Historias)
 
